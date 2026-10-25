@@ -2,7 +2,7 @@
 
 PKG Inspector: aplicación de escritorio (Tkinter) para mirar por dentro un instalador `.pkg` de
 macOS sin instalarlo. Lo abre con `pkgutil --expand`, saca el `Payload` con `cpio` en una carpeta
-temporal y enseña el árbol de ficheros que instalaría y sus guiones (preinstall, postinstall…).
+temporal y enseña el árbol de ficheros que instalaría y sus scripts (preinstall, postinstall…).
 Solo funciona en macOS.
 
 ## Qué hay en cada sitio
@@ -21,8 +21,8 @@ README.md          la lista de cosas pendientes
 - `./build_mac_app.sh` — deja `dist/PKG Inspector.app` y borra `build/` y `__pycache__/`.
 
 **No hay pruebas.** Se prueba a mano: abrir un `.pkg` real y ver que salen el árbol de ficheros y los
-guiones, que «mostrar en Finder» y abrir un guion funcionan, y que al cerrar se borra la carpeta
-temporal. Pendiente (README): paquetes sin `Payload` y guiones en subcarpetas.
+scripts, que «mostrar en Finder» y abrir un script funcionan, y que al cerrar se borra la carpeta
+temporal. Pendiente (README): paquetes sin `Payload` y scripts en subcarpetas.
 
 ## Qué no se toca
 
